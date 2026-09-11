@@ -56,7 +56,7 @@ Check the [config file](https://github.com/MSD-IRIMAS/MultiSource-TSC/blob/main/
 
 Then you can run with python3 the `main.py` file. 
 
-If you want to get your full results with deep learning models you should run either `tests_DL.py`for Decision Level fusion or `tests_FL`for Feature Level fusion. 
+If you want to get your full results with deep learning models you should run either `tests_DL.py` for Decision Level fusion or `tests_FL.py` for Feature Level fusion. 
 
 ## Acknowledgments
 
