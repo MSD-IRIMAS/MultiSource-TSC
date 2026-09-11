@@ -1,0 +1,32 @@
+hydra :
+    job :
+      name : "multideep_lite_multisen_sits"
+    run :
+      dir : exps/${hydra.job.name}
+
+task : "multideep" # multideep, multiknn, multimultirocketsplit, multimultirocketjoin, multiquantjoin, multiquantsplit, multicatch22join, multicatch22split
+
+output_dir : result/
+root_path: "/app/data/"
+
+max_score_value: 1.0
+
+fold_number : 0 
+dataset_name : "multisen_sits"
+n_classes: 20
+
+MultiDeepClassifier:
+  architecture: "lite" #lite, tempcnn, hinception
+  type: "offline" #online or offline
+  epochs: 1500
+  batch_size: 64
+
+MultiMultiRocket:   
+  n_kernels: 10000
+  max_dilations_per_kernel: 32
+  random_state: 42
+
+MultiKNN:
+  n_neighbors: 3
+  n_jobs: 1
+  distance: "dtw" # "dtw" or "msm"
